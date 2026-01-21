@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "claude-fix": "node scripts/claude-eslint-fix.js"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "eslint": "^8.57.1"
+  }
+}
